@@ -1,0 +1,25 @@
+Analyzing taskmen_flutter_v2...                                 
+
+   info • The type parameter name 'Type' matches a visible type name • lib/core/utils/use_case.dart:6:24 • avoid_types_as_parameter_names
+   info • Don't use 'BuildContext's across async gaps • lib/features/attendance/presentation/view/attendance_view.dart:272:19 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/attendance/presentation/view/attendance_view.dart:279:38 • use_build_context_synchronously
+   info • Missing type annotation • lib/features/attendance/presentation/view/attendance_view.dart:336:3 • strict_top_level_inference
+   info • Don't use 'BuildContext's across async gaps • lib/features/attendance/presentation/view/attendance_view.dart:405:58 • use_build_context_synchronously
+warning • The '!' will have no effect because the receiver can't be null • lib/features/attendance/presentation/widgets/map_widget.dart:51:34 • unnecessary_non_null_assertion
+warning • The '!' will have no effect because the receiver can't be null • lib/features/attendance/presentation/widgets/map_widget.dart:52:34 • unnecessary_non_null_assertion
+   info • Parameter 'key' could be a super parameter • lib/features/bottom_navigation/presentation/widgets/bottom_nav_item.dart:15:9 • use_super_parameters
+   info • Don't use 'BuildContext's across async gaps • lib/features/checkin_visit/presentation/view/checkin_visit_view.dart:290:30 • use_build_context_synchronously
+   info • Missing type annotation • lib/features/checkin_visit/presentation/view/checkin_visit_view.dart:366:3 • strict_top_level_inference
+   info • Don't invoke 'print' in production code • lib/features/checkin_visit/presentation/view/checkin_visit_view.dart:419:15 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/checkin_visit/presentation/view/checkin_visit_view.dart:420:15 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/checkin_visit/presentation/view/checkin_visit_view.dart:421:15 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/checkin_visit/presentation/view/checkin_visit_view.dart:422:15 • avoid_print
+   info • Don't use 'BuildContext's across async gaps • lib/features/checkin_visit/presentation/view/checkin_visit_view.dart:461:13 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/detail_planning/presentation/view/detail_planning_view.dart:102:27 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/list_of_visit/presentation/view/visit_wrapper_view.dart:116:56 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/list_of_visit/presentation/view/visit_wrapper_view.dart:124:58 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/list_of_visit/presentation/view/visit_wrapper_view.dart:132:61 • use_build_context_synchronously
+   info • Missing type annotation • lib/features/location/bloc/get_current_position_cubit/get_current_position_cubit.dart:14:3 • strict_top_level_inference
+   info • Don't use 'BuildContext's across async gaps • lib/features/settings/presentation/views/settings_view.dart:50:35 • use_build_context_synchronously
+
+21 issues found. (ran in 2.1s)

@@ -1,0 +1,56 @@
+Analyzing taskmen_flutter_v2...                                 
+
+   info • 'color' is deprecated and shouldn't be used. Use backgroundColor instead. This feature was deprecated after v3.33.0-0.2.pre • lib/app/view/app.dart:79:19 • deprecated_member_use
+   info • 'WillPopScope' is deprecated and shouldn't be used. Use PopScope instead. The Android predictive back feature will not work with WillPopScope. This feature was deprecated after v3.12.0-1.0.pre • lib/app/widgets/custom_dialog_widget.dart:15:12 • deprecated_member_use
+   info • 'WillPopScope' is deprecated and shouldn't be used. Use PopScope instead. The Android predictive back feature will not work with WillPopScope. This feature was deprecated after v3.12.0-1.0.pre • lib/app/widgets/custom_dialog_widget.dart:48:12 • deprecated_member_use
+   info • 'WillPopScope' is deprecated and shouldn't be used. Use PopScope instead. The Android predictive back feature will not work with WillPopScope. This feature was deprecated after v3.12.0-1.0.pre • lib/app/widgets/custom_dialog_widget.dart:111:12 • deprecated_member_use
+   info • 'WillPopScope' is deprecated and shouldn't be used. Use PopScope instead. The Android predictive back feature will not work with WillPopScope. This feature was deprecated after v3.12.0-1.0.pre • lib/app/widgets/custom_dialog_widget.dart:177:12 • deprecated_member_use
+   info • 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre • lib/app/widgets/custom_dropdown.dart:43:11 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/app/widgets/loading_widget.dart:17:35 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/app/widgets/textfield_with_label.dart:67:32 • deprecated_member_use
+   info • The imported package 'logger' isn't a dependency of the importing package • lib/bootstrap.dart:7:8 • depend_on_referenced_packages
+   info • The type of the right operand ('ConnectivityResult') isn't a subtype or a supertype of the left operand ('List<ConnectivityResult>') • lib/core/platform/network_info.dart:16:31 • unrelated_type_equality_checks
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/core/utils/global_definition.dart:10:17 • deprecated_member_use
+   info • The type parameter name 'Type' matches a visible type name • lib/core/utils/use_case.dart:6:24 • avoid_types_as_parameter_names
+   info • Don't use 'BuildContext's across async gaps • lib/features/attendance/presentation/view/attendance_view.dart:272:19 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/attendance/presentation/view/attendance_view.dart:279:38 • use_build_context_synchronously
+   info • Missing type annotation • lib/features/attendance/presentation/view/attendance_view.dart:336:3 • strict_top_level_inference
+   info • Don't use 'BuildContext's across async gaps • lib/features/attendance/presentation/view/attendance_view.dart:405:58 • use_build_context_synchronously
+  error • The named parameter 'zoom' isn't defined • lib/features/attendance/presentation/widgets/map_widget.dart:25:9 • undefined_named_parameter
+  error • The named parameter 'center' isn't defined • lib/features/attendance/presentation/widgets/map_widget.dart:28:9 • undefined_named_parameter
+  error • The named parameter 'child' is required, but there's no corresponding argument • lib/features/attendance/presentation/widgets/map_widget.dart:42:13 • missing_required_argument
+  error • The named parameter 'builder' isn't defined • lib/features/attendance/presentation/widgets/map_widget.dart:44:15 • undefined_named_parameter
+  error • The named parameter 'child' is required, but there's no corresponding argument • lib/features/attendance/presentation/widgets/map_widget.dart:47:15 • missing_required_argument
+warning • The '!' will have no effect because the receiver can't be null • lib/features/attendance/presentation/widgets/map_widget.dart:51:34 • unnecessary_non_null_assertion
+warning • The '!' will have no effect because the receiver can't be null • lib/features/attendance/presentation/widgets/map_widget.dart:52:34 • unnecessary_non_null_assertion
+  error • The named parameter 'builder' isn't defined • lib/features/attendance/presentation/widgets/map_widget.dart:54:17 • undefined_named_parameter
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/attendance/presentation/widgets/map_widget.dart:56:40 • deprecated_member_use
+   info • Parameter 'key' could be a super parameter • lib/features/bottom_navigation/presentation/widgets/bottom_nav_item.dart:15:9 • use_super_parameters
+warning • Unused import: 'package:taskmen/features/create_assignment/data/models/customer_model.dart' • lib/features/checkin_visit/data/models/visit_model.dart:4:8 • unused_import
+warning • Unused import: 'package:taskmen/features/assignments/domain/usecase/get_dashboard_assignments_usecase.dart' • lib/features/checkin_visit/data/repositories/visit_repository_impl.dart:8:8 • unused_import
+warning • Unused import: 'package:taskmen/features/create_assignment/domain/entities/customer_entity.dart' • lib/features/checkin_visit/domain/entities/visit_entity.dart:4:8 • unused_import
+warning • Unused import: 'package:taskmen/features/assignments/domain/usecase/get_dashboard_assignments_usecase.dart' • lib/features/checkin_visit/domain/repositories/visit_repository.dart:5:8 • unused_import
+warning • Unused import: 'package:taskmen/features/assignments/domain/usecase/get_dashboard_assignments_usecase.dart' • lib/features/checkin_visit/domain/usecase/get_visits_usecase.dart:6:8 • unused_import
+   info • 'WillPopScope' is deprecated and shouldn't be used. Use PopScope instead. The Android predictive back feature will not work with WillPopScope. This feature was deprecated after v3.12.0-1.0.pre • lib/features/checkin_visit/presentation/view/checkin_visit_view.dart:80:12 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/features/checkin_visit/presentation/view/checkin_visit_view.dart:257:38 • use_build_context_synchronously
+   info • Missing type annotation • lib/features/checkin_visit/presentation/view/checkin_visit_view.dart:313:3 • strict_top_level_inference
+   info • Don't invoke 'print' in production code • lib/features/checkin_visit/presentation/view/checkin_visit_view.dart:355:15 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/checkin_visit/presentation/view/checkin_visit_view.dart:356:15 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/checkin_visit/presentation/view/checkin_visit_view.dart:357:15 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/checkin_visit/presentation/view/checkin_visit_view.dart:358:15 • avoid_print
+   info • Don't use 'BuildContext's across async gaps • lib/features/checkin_visit/presentation/view/checkin_visit_view.dart:390:58 • use_build_context_synchronously
+   info • 'WillPopScope' is deprecated and shouldn't be used. Use PopScope instead. The Android predictive back feature will not work with WillPopScope. This feature was deprecated after v3.12.0-1.0.pre • lib/features/checkin_visit/presentation/view/checkout_visit_form_view.dart:113:12 • deprecated_member_use
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/checkin_visit/presentation/view/checkout_visit_form_view.dart:544:59 • deprecated_member_use
+   info • The imported package 'logger' isn't a dependency of the importing package • lib/features/create_assignment/presentation/view/create_assignment_view.dart:5:8 • depend_on_referenced_packages
+   info • Don't use 'BuildContext's across async gaps • lib/features/detail_planning/presentation/view/detail_planning_view.dart:102:27 • use_build_context_synchronously
+   info • 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss • lib/features/home/presentation/view/home_view.dart:247:91 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/features/list_of_visit/presentation/view/visit_wrapper_view.dart:116:56 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/list_of_visit/presentation/view/visit_wrapper_view.dart:124:58 • use_build_context_synchronously
+   info • Don't use 'BuildContext's across async gaps • lib/features/list_of_visit/presentation/view/visit_wrapper_view.dart:132:61 • use_build_context_synchronously
+   info • Missing type annotation • lib/features/location/bloc/get_current_position_cubit/get_current_position_cubit.dart:14:3 • strict_top_level_inference
+   info • 'desiredAccuracy' is deprecated and shouldn't be used. use settings parameter with AndroidSettings, AppleSettings, WebSettings, or LocationSettings • lib/features/location/bloc/get_current_position_cubit/get_current_position_cubit.dart:40:11 • deprecated_member_use
+   info • 'MaterialStatePropertyAll' is deprecated and shouldn't be used. Use WidgetStatePropertyAll instead. Moved to the Widgets layer to make code available outside of Material. This feature was deprecated after v3.19.0-0.3.pre • lib/features/report/presentation/views/report_tabbar_view.dart:62:29 • deprecated_member_use
+   info • Don't use 'BuildContext's across async gaps • lib/features/settings/presentation/views/settings_view.dart:50:35 • use_build_context_synchronously
+  error • The class 'InternetConnectionChecker' doesn't have an unnamed constructor • lib/injection_container.dart:216:34 • new_with_undefined_constructor_default
+
+52 issues found. (ran in 1.9s)
